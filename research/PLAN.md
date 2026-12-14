@@ -1,18 +1,18 @@
 # Research Plan
 
-## Phase 0 – Group requirements (input needed)
-- [ ] How many players, and how many online at once
-- [ ] Playstyle: vanilla+, tech/automation, magic, adventure/exploration, or kitchen sink
-- [ ] Host PC specs (CPU, RAM) and rough specs of friends' PCs
-- [ ] Everyone on Java Edition? (mods are Java-only)
-- [ ] Must-have mods anyone already wants
+## Phase 0 – Group requirements ✅ → `research/00-requirements.md`
+- [x] Up to 5 players
+- [x] Vanilla+ base, with the best tech, magic and adventure mods; dimension travel is a priority
+- [x] Host: i7-11700F, 64 GB RAM, NVMe, RTX 3060, Windows 11
+- [x] Everyone on Java Edition
+- [x] Wanted: Mekanism, Tinkers' Construct (+ addons), bundled resource packs and shaders
 
-## Phase 1 – Version landscape → `research/01-versions.md`
+## Phase 1 – Version landscape ✅ (first pass) → `research/01-versions.md`
 - [ ] Newest Minecraft release and its version-numbering scheme
 - [ ] Loader support for the newest release and the previous one or two
 - [ ] Where most maintained mods actually are (Modrinth/CurseForge filters)
 
-## Phase 2 – Loader comparison → `research/02-loaders.md`
+## Phase 2 – Loader comparison ✅ (first pass) → `research/02-loaders.md`
 Compare Fabric, NeoForge, Forge and Quilt on:
 - [ ] Number of quality mods for the target version
 - [ ] Performance mods (client rendering, server ticking)
